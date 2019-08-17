@@ -1,7 +1,7 @@
 0.1.0: stamp cards for 5.1!
 
 - [x] set up github repo
-- [ ] get an express server up
+- [x] get an express server up
 - [ ] "The virtual maid cafe is closed" static page
 - [ ] "We're live! Log in or sign up to get a stamp card~" static page
 - [ ] "We're live! Visit the chat to get your card stamped!" static page
