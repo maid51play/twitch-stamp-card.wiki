@@ -2,7 +2,7 @@
 
 - [x] set up github repo
 - [x] get an express server up
-- [ ] "The virtual maid cafe is closed" static page
+- [x] "The virtual maid cafe is closed" static page
 - [ ] "We're live! Log in or sign up to get a stamp card~" static page
 - [ ] "We're live! Visit the chat to get your card stamped!" static page
 - [ ] "The event you are trying to receive stamps for is already over :c" static page
