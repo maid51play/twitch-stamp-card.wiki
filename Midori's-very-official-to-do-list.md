@@ -5,7 +5,7 @@
 - [x] "The virtual maid cafe is closed" static page
 - [x] "We're live! Log in or sign up to get a stamp card~" static page
 - [x] "We're live! Visit the chat to get your card stamped!" static page
-- [ ] "The event you are trying to receive stamps for is already over :c" static page
+- [x] "The event you are trying to receive stamps for is already over :c" static page
 - [ ] wip stamp card static page (should display username and number of stamps)
 - [ ] enable twitch authentication
 - [ ] if 5.1 play is streaming (unauthenticated) => show the log in page
