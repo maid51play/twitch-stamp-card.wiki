@@ -16,6 +16,7 @@
 - [ ] visiting this route authenticated increases stamp count once per logged in user
 - [ ] when 5.1 play goes offline, archive the current stream.
 - [ ] visiting an archived uuid displays the "the event is already over" page, regardless of log in status
+- [ ] deploy with cron job to re-up the webhook
 
 ```
 stamp: {
