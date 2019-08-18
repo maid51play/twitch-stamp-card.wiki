@@ -8,8 +8,6 @@
 - [x] "The event you are trying to receive stamps for is already over :c" static page
 - [x] wip stamp card static page (should display username and number of stamps)
 - [x] enable twitch authentication
-- [ ] if 5.1 play is streaming (unauthenticated) => show the log in page
-- [ ] if 5.1 is streaming (authenticated) => show the visit the chat page
 - [ ] when 5.1 play goes live, generate a uuid for the stream (save in db?)
 - [ ] route the stamp card page with a uuid "?event=" param
 - [ ] visiting this page when unauthenticated gives you the log in static page and redirects back to the stamp card
