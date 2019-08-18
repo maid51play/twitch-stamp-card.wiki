@@ -8,13 +8,14 @@
 - [x] "The event you are trying to receive stamps for is already over :c" static page
 - [x] wip stamp card static page (should display username and number of stamps)
 - [x] enable twitch authentication
-- [ ] when 5.1 play goes live, generate a uuid for the stream (save in db?)
-- [ ] route the stamp card page with a uuid "?event=" param
-- [ ] visiting this page when unauthenticated gives you the log in static page and redirects back to the stamp card
-- [ ] visiting this route authenticated increases stamp count once per logged in user
-- [ ] when 5.1 play goes offline, archive the current stream.
-- [ ] visiting an archived uuid displays the "the event is already over" page, regardless of log in status
+- [x] when 5.1 play goes live, generate a uuid for the stream (save in db?)
+- [x] route the stamp card page with a uuid "?event=" param
+- [x] visiting this page when unauthenticated gives you the log in static page and redirects back to the stamp card
+- [x] visiting this route authenticated increases stamp count once per logged in user
+- [x] when 5.1 play goes offline, archive the current event.
+- [x] visiting an archived uuid displays the "the event is already over" page
 - [ ] deploy with cron job to re-up the webhook
+- [ ] periodically check state of stream and archive outdated events
 
 ```
 stamp: {
