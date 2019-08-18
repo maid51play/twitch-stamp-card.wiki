@@ -37,6 +37,7 @@ event: {
 
 0.2.0: twitch bot integration!
 - [ ] twitch bot that responds to !stamp with a link to the active stamp card or an explanation that the stream is still offline
+
 ...
 
 1.0.0: allow any twitch channel to create a stamp card!!
